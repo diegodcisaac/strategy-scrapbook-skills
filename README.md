@@ -80,11 +80,73 @@ cp -r strategy-scrapbook-skills/skills/* ~/.agents/skills/   # cross-agent root
 # Claude Code: ~/.claude/skills/ · Copilot CLI: ~/.copilot/skills/
 ```
 
-Then just work: ask your agent to frame the problem, hunt the insight, write
-the brief, judge the creative — or invoke the orchestrator and let it route.
-
 Works in Portuguese or English; framework names and quotes stay in English,
 applied in your language.
+
+## How to use
+
+Don't describe the skills. Bring a real problem and let the orchestrator
+route:
+
+```text
+Use the strategy-scrapbook orchestrator. A regional supermarket chain is
+losing share to discounters. The client asked for a loyalty app. I suspect
+that's not the problem. Diagnose where we are and start.
+```
+
+It will refuse the pre-solved brief and make you finish one sentence first
+— the business issue + **BECAUSE** + why it's happening. No BECAUSE, no
+research, no brief. That refusal is the product.
+
+Or go straight to a phase. A few prompts that show the range (full worked
+examples, EN + PT, in **[docs/USAGE.md](docs/USAGE.md)**):
+
+**Reframe a stuck business (Phase 1, PT):**
+
+```text
+Usa strategy-defining-the-problem. SaaS B2B: produto bom, churn baixo,
+aquisição travada há 3 trimestres. O time acha que é preço, o fundador
+acha que é marca. Define o problema de verdade — Phoenix Checklist e
+survivorship bias incluídos.
+```
+
+**Audit a dead audience description (Phase 2, PT):**
+
+```text
+Usa strategy-finding-insight. Público atual: "Mulheres 30–45, classe B,
+mães, valorizam praticidade e qualidade." Audita Boring vs Vivid e
+reescreve como cena. Depois força: "We thought X but it's really Y."
+```
+
+**Force a brief to decide (Phase 3, EN):**
+
+```text
+Use strategy-writing-the-brief. Insight: "We thought people plan dinner,
+but really they decide at 6pm, tired, in front of an open fridge."
+Kernel, one comms focus, and answer out loud: What DECISION have you made?
+```
+
+**Defend creative from dilution (Phase 4, EN):**
+
+```text
+Use strategy-evaluating-creative. Four feedback rounds added a mascot, a
+jingle and a promo to a simple idea. Whole-dog check, then tell me what
+to defend and what to kill.
+```
+
+**Turn a constraint into fuel (Phase 5, EN):**
+
+```text
+Use strategy-templates. Media budget is 10% of the category leader's, no
+TV. How can we make this constraint beautiful? Run the We Can If wheel.
+```
+
+The pattern: name the skill (or the orchestrator), bring the real
+situation, and let the frameworks do the pushing — BECAUSE framing,
+Discovery Brief, Kernel + DECISION, noticeable/memorable/irrefutable,
+A Beautiful Constraint. Stuck usually means wrong phase, not weak effort;
+the orchestrator's symptom table in [docs/USAGE.md](docs/USAGE.md) routes
+you in seconds.
 
 ## Attribution & honesty
 
