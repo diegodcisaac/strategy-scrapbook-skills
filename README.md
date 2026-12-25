@@ -1,3 +1,5 @@
+![strategy-scrapbook-skills](assets/banner.png)
+
 # Strategy Scrapbook Skills
 
 > Cinco skills de estratégia de marca + uma orquestradora, destiladas de *The Strategy & Planning Scrapbook* — para agentes de IA que trabalham como estrategistas, não como resumidores.
