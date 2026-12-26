@@ -1,0 +1,13 @@
+{
+  "name": "strategy-scrapbook",
+  "description": "Leve um trabalho de marca do pedido confuso até a peça aprovada, com a IA pensando junto com você.",
+  "version": "0.2.0",
+  "author": {
+    "name": "Diego Isaac",
+    "url": "https://github.com/diegodcisaac"
+  },
+  "homepage": "https://github.com/diegodcisaac/strategy-scrapbook-skills",
+  "repository": "https://github.com/diegodcisaac/strategy-scrapbook-skills",
+  "license": "MIT",
+  "keywords": ["estrategia", "marca", "marketing", "insight", "briefing", "strategy", "creative-brief"]
+}

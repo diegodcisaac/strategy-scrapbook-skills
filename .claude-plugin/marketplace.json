@@ -1,0 +1,25 @@
+{
+  "name": "strategy-scrapbook-skills",
+  "owner": {
+    "name": "Diego Isaac",
+    "url": "https://github.com/diegodcisaac"
+  },
+  "metadata": {
+    "description": "Skills em português para levar um trabalho de marca do pedido até a peça aprovada, com a IA pensando junto.",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "strategy-scrapbook",
+      "source": "./",
+      "description": "Seis skills para trabalho de marca: definir o problema, encontrar o insight, escrever o briefing, avaliar a criação, destravar com uma ferramenta simples e saber por onde começar.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Diego Isaac"
+      },
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["estrategia", "marca", "marketing", "insight", "briefing", "criacao"]
+    }
+  ]
+}
