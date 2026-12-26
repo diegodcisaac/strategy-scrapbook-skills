@@ -31,7 +31,7 @@ preserved).
 
 | Skill | Phase | What it does | Reach for it when… |
 |---|---|---|---|
-| [`strategy-defining-the-problem`](skills/strategy-defining-the-problem/SKILL.md) | 1 | BECAUSE framing, 4 problem types, Sharp's Seven Rules for Brand Growth, Category Entry Points, CIA Phoenix Checklist, survivorship bias | a brief arrives pre-solved, growth stalls, nobody agrees why |
+| [`strategy-defining-the-problem`](skills/strategy-defining-the-problem/SKILL.md) | 1 | Finds what is holding a brand back and whether communications can fix it. In Portuguese, with a worked example | a brief arrives pre-solved, growth stalls, nobody agrees why |
 | [`strategy-finding-insight`](skills/strategy-finding-insight/SKILL.md) | 2 | Discovery Brief, research differently, intellectual mischief, Pollard's "We thought X but it's really Y", enemies, Boring vs Vivid | research returns facts and averages, no truth with tension |
 | [`strategy-writing-the-brief`](skills/strategy-writing-the-brief/SKILL.md) | 3 | Rumelt's Kernel, "What DECISION have you made?", Truth BUT Opposing Truth, 6 comms focus areas, positioning template, FCB strategy questions | writing or reviewing a brief, positioning or one-pager |
 | [`strategy-evaluating-creative`](skills/strategy-evaluating-creative/SKILL.md) | 4 | FCB creative checklist, Ogilvy's noticeable/memorable/irrefutable, whole-dog check, choose-and-defend, attention by contrast | creative reviews; feedback rounds diluting an idea |
@@ -152,9 +152,10 @@ you in seconds.
 
 ## Attribution & honesty
 
-*The Strategy & Planning Scrapbook* is a **third-party compilation** — the
-author is unnamed in the document — that collects frameworks from named
-practitioners. Those frameworks belong to their authors: Byron Sharp,
+*The Strategy & Planning Scrapbook* is a compilation by
+[Alex Morris](https://stratscraps.substack.com/about), who collects frameworks
+from named practitioners and sells it as
+[a printed book](https://blurb.co.uk/b/10849302-the-strategy-scrapbook-expanded-edition). Those frameworks belong to their authors: Byron Sharp,
 Richard Rumelt, David Ogilvy, Dave Trott, Mark Pollard, Kevin Lane Keller,
 Phil Barden, Adam Morgan & Mark Barden, FCB, BBH, and many others, credited
 inline throughout.
@@ -163,7 +164,7 @@ This repository is **structured study notes / extraction** — frameworks,
 decision rules and tests reorganized for agent use — not the source text.
 Quotes are short and attributed. No affiliation with or endorsement by the
 scrapbook's compiler or any framework author is claimed. If you love this
-material, go read the originals: *How Brands Grow*, *Good Strategy, Bad
+material, start with Alex Morris's book and then the originals: *How Brands Grow*, *Good Strategy, Bad
 Strategy*, *Ogilvy on Advertising*, *Creative Mischief*, *A Beautiful
 Constraint*, *Decoded*.
 

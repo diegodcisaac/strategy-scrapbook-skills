@@ -132,9 +132,9 @@ project-specific context.
 
 ## Source & Attribution
 
-Distilled from *The Strategy & Planning Scrapbook — Expanded Edition*, a
-third-party compilation (author unnamed in the document) that collects
-frameworks from named practitioners — each framework stays credited to its
+Distilled from *The Strategy & Planning Scrapbook — Expanded Edition*, compiled by
+[Alex Morris](https://stratscraps.substack.com/about), which collects frameworks
+from named practitioners — each framework stays credited to its
 author (Sharp, Rumelt, Ogilvy, Trott, Pollard, Keller, Barden, Morgan &
 Barden, FCB, BBH, and others). Quotes are short and attributed. This skill
 set is structured study notes, not the source text, and claims no affiliation

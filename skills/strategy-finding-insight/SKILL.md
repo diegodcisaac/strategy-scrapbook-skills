@@ -119,9 +119,9 @@ The Häagen-Dazs contrast above is the chapter in miniature: same person, two de
 
 ## Source & Attribution
 
-Distilled from *The Strategy & Planning Scrapbook — Expanded Edition*, a
-third-party compilation (author unnamed in the document) that collects
-frameworks from named practitioners — each framework above stays credited to
+Distilled from *The Strategy & Planning Scrapbook — Expanded Edition*, compiled by
+[Alex Morris](https://stratscraps.substack.com/about), which collects frameworks
+from named practitioners — each framework above stays credited to
 its author (Sharp, Rumelt, Ogilvy, Trott, Pollard, Keller, Barden, Morgan &
 Barden, FCB, BBH, and others). Page citations (p.…) refer to the scrapbook.
 Quotes are short and attributed. This skill is structured study notes, not
