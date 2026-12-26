@@ -31,10 +31,10 @@ preserved).
 
 | Skill | Phase | What it does | Reach for it when… |
 |---|---|---|---|
-| [`strategy-defining-the-problem`](skills/strategy-defining-the-problem/SKILL.md) | 1 | BECAUSE framing, 4 problem types, Sharp's Seven Rules for Brand Growth, Category Entry Points, CIA Phoenix Checklist, survivorship bias | a brief arrives pre-solved, growth stalls, nobody agrees why |
-| [`strategy-finding-insight`](skills/strategy-finding-insight/SKILL.md) | 2 | Discovery Brief, research differently, intellectual mischief, Pollard's "We thought X but it's really Y", enemies, Boring vs Vivid | research returns facts and averages, no truth with tension |
-| [`strategy-writing-the-brief`](skills/strategy-writing-the-brief/SKILL.md) | 3 | Rumelt's Kernel, "What DECISION have you made?", Truth BUT Opposing Truth, 6 comms focus areas, positioning template, FCB strategy questions | writing or reviewing a brief, positioning or one-pager |
-| [`strategy-evaluating-creative`](skills/strategy-evaluating-creative/SKILL.md) | 4 | FCB creative checklist, Ogilvy's noticeable/memorable/irrefutable, whole-dog check, choose-and-defend, attention by contrast | creative reviews; feedback rounds diluting an idea |
+| [`strategy-defining-the-problem`](skills/strategy-defining-the-problem/SKILL.md) | 1 | Finds what is holding a brand back and whether communications can fix it. In Portuguese, with a worked example | a brief arrives pre-solved, growth stalls, nobody agrees why |
+| [`strategy-finding-insight`](skills/strategy-finding-insight/SKILL.md) | 2 | Prepares customer conversations, suggests where to look and tests whether a line is an insight or just an observation. In Portuguese, with a worked example | you have data and no idea, or the audience is just an age range |
+| [`strategy-writing-the-brief`](skills/strategy-writing-the-brief/SKILL.md) | 3 | Writes a one-page brief that gives direction and leaves room to create, or reviews one you already have. In Portuguese, with templates and a worked example | you need to brief a designer, an agency, a team or an AI |
+| [`strategy-evaluating-creative`](skills/strategy-evaluating-creative/SKILL.md) | 4 | Helps you judge a piece, choose between options and give feedback a creator can use. In Portuguese, with a message template and a worked example | you have work to approve, or too many opinions are watering an idea down |
 | [`strategy-templates`](skills/strategy-templates/SKILL.md) | 5 | Paragraph presentation frameworks, A Beautiful Constraint, Fast Idea Generator, Question Ladder, Interview Guide, Journey Map, Censydiam, Benefit Ladder, Keller Resonance, Strategy Deck cards | structuring a deck, ideation, research, brand mapping, constraint as fuel |
 | [`strategy-scrapbook`](skills/strategy-scrapbook/SKILL.md) | Orchestrator | Entry diagnosis, routing between phases, phase handoffs and gates | starting end-to-end, or stuck and unsure which phase you're in |
 
@@ -152,9 +152,10 @@ you in seconds.
 
 ## Attribution & honesty
 
-*The Strategy & Planning Scrapbook* is a **third-party compilation** — the
-author is unnamed in the document — that collects frameworks from named
-practitioners. Those frameworks belong to their authors: Byron Sharp,
+*The Strategy & Planning Scrapbook* is a compilation by
+[Alex Morris](https://stratscraps.substack.com/about), who collects frameworks
+from named practitioners and sells it as
+[a printed book](https://blurb.co.uk/b/10849302-the-strategy-scrapbook-expanded-edition). Those frameworks belong to their authors: Byron Sharp,
 Richard Rumelt, David Ogilvy, Dave Trott, Mark Pollard, Kevin Lane Keller,
 Phil Barden, Adam Morgan & Mark Barden, FCB, BBH, and many others, credited
 inline throughout.
@@ -163,7 +164,7 @@ This repository is **structured study notes / extraction** — frameworks,
 decision rules and tests reorganized for agent use — not the source text.
 Quotes are short and attributed. No affiliation with or endorsement by the
 scrapbook's compiler or any framework author is claimed. If you love this
-material, go read the originals: *How Brands Grow*, *Good Strategy, Bad
+material, start with Alex Morris's book and then the originals: *How Brands Grow*, *Good Strategy, Bad
 Strategy*, *Ogilvy on Advertising*, *Creative Mischief*, *A Beautiful
 Constraint*, *Decoded*.
 

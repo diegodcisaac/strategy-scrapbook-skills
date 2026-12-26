@@ -1,135 +1,142 @@
 ---
 name: strategy-finding-insight
-description: "Find a real insight — a hidden human truth with tension — instead of facts, observations and averages: Discovery Brief, FCB research-differently, intellectual mischief, Pollard's 'We thought X but it's really Y', defining enemies, Boring vs Vivid, the reaction test. Use when research returns data but no truth, when audience descriptions read like demographics, or before writing a brief. Works in Portuguese or English; framework names and quotes stay in English. Part of the strategy-scrapbook skill set; takes the framed problem from strategy-defining-the-problem, hands off to strategy-writing-the-brief."
+description: >-
+  Ajuda a descobrir algo verdadeiro sobre os clientes que o mercado ainda não
+  percebeu, e a escrever isso em uma frase. Prepara a conversa com clientes,
+  sugere onde procurar quando todo mundo tem os mesmos dados e testa se a frase
+  é insight ou só uma observação. Use quando a pessoa disser "preciso de um
+  insight", "o que eu pergunto para os meus clientes?", "meu público é mulher
+  de 30 a 45 anos, e daí?", "tenho dados e nenhuma ideia" ou "isso é um insight
+  ou é óbvio?". Em inglês: finding insight, discovery brief, audience
+  description. Para ler muitas avaliações ou entrevistas já feitas, use a
+  tension-mining, se estiver instalada.
+license: MIT
+metadata:
+  author: Diego Isaac
+  version: "0.2.0"
 ---
 
-# Finding Insight — Strategy Scrapbook, Phase 2 of 5
+# Encontrar o insight
 
-**Phase 2 of 5** in the strategy-scrapbook set. Input: a framed problem from
-`strategy-defining-the-problem` (business issue + BECAUSE). Output: one insight —
-hidden human truth + tension + feeling, sayable in small words — which becomes
-the brief's proposition in `strategy-writing-the-brief`.
+Ajude a pessoa a enxergar o cliente de um jeito que ela ainda não tinha visto, com prova. Você prepara as perguntas, procura padrões e sugere frases. Ela conhece as pessoas e diz o que soa verdadeiro.
 
-## Core Idea
-Indifference demands the extraordinary (Martin Weigel). An insight is a hidden human truth with tension in it — not a fact, not an observation, not an average. Facts should be the beginning, not the end; say big things with small words.
+**Insight**, aqui, é algo que o cliente vive e reconhece na hora, mas que quase ninguém do mercado diz. Ele muda o que a marca faria em seguida.
 
-## Frameworks Introduced
-- **Reductionism vs Emergentism** (p.43, handwritten): Reductionism — thing = parts (exploded technical drawing; "we often do this…"); Emergentism — thing > parts (the whole person; "…when what we want is this"). Planners decompose brands/people into components when the goal is an emergent whole.
-- **Don't be a bore** (Vikki Ross, p.41): only thinking/talking/studying advertising and socialising with advertising people makes you a bore — the rationale for the off-centre research manifestos below. Insight sources must come from outside advertising culture.
-- **Reckless Insights** (p.58): appetite-led, experimental insight-hunting (honey-tasting bear choosing among labelled bowls). Paired with the handwritten equation **"Fuck Facts → Reveal Something"** (p.59): the planner's job is revelation, not fact-reporting.
-- **The skateboarding definition** (p.60, handwritten): when you skate, you see the world differently — "stairs" become "a set" — and that's what a good insight should do: **re-see familiar things under a new description**.
-- **Start Doing Research Differently** (FCB, *Getting to what Matters*): 1) Don't only talk to the consumer — talk to someone who spends their life understanding the target (wife, kids, boss, neighbor, garbage man, probation officer). 2) Send a disposable camera and a one-time brief. 3) Get them to write something and word-cloud it. 4) Set up a video confessional booth. 5) People love playing marketer — give them your job. 6) Think of the rote thing to do; do the opposite. 7) Get 10 smart people to write 10 Onion headlines for your brand or category. 8) Go to their house as a forensic criminologist. 9) Pitch ideas at account people until one makes them think you're insane — then do that one.
-- **Research We Will Pursue** (Intellectual Mischief): research that has nothing to do with what you're working on but is interesting; from a different discipline/medium with a similar idea; from a different perspective experiencing your work; deep academic research; social media; self-published/zines/word on the street; Wikipedia; historical work 10/20/40 years old; by someone least connected and most connected to your topic; by someone who isn't white, isn't a man; from an adjacent industry; much older and much younger than you.
-- **Write a Discovery Brief** (FCB): list the questions research must answer before you can write an informed brief — what has/hasn't worked in the category; what competitors have done; who current buyers and non-buyers are; why people aren't buying; what motivates purchase or hesitation; related cultural conversations; usage occasions; category advertising conventions (to follow or break); what animates people about the product on social media; tensions/controversies/fears in the category; what the product says about the buyer.
-- **Charting a Course**: What are the specific business goals? Where will the business come from? Who are the people associated with this growth, and where can we find them? What do they think/feel/do today, and why (point A)? What do we want them to think/feel/do (point B)? What info or experience moves them from A to B, and how? When and where are they receptive to the brand/communications?
-- **Define Who You Don't Want to Be**: "I ask you to judge me by my enemies" (Franklin D. Roosevelt). Forces acceptance that you won't appeal to everyone — in a brief it might come to life as "Piss off vegetarians." Source: BBH, *If you want to speak to everyone, speak to someone*.
-- **7 Ways to Get Numbers That Matter** (FCB; the scrapbook lists 8): be vigilant daily; search outside usual sources; get more minds on it; juxtapose related numbers to create new information; try different contexts (social angle, emotional angle, time/length/volume); turn them over (2% one way may be less interesting than 98% the other); field questions nobody's asking; compare to something unrelated and absurd to drive the point home.
-- **A Beginner's Guide to Writing an Insight** (Mark Pollard): 1) List what you've found. 2) Select what you haven't heard before. 3) Play with the pattern "We thought X but it's really Y" (e.g. "We thought alcoholism was just about the drug but, really, it's people trying to fill a hole"). 4) Rewrite.
-- **Do You Have an Insight?** (adapted from FCB): Have you done the kind of research nobody else is doing? Do you know what's going to make people care? Where is the conflict — the tension? Does it have potential to make an audience feel something? Do you have a human truth that isn't immediately obvious — an insight, not an observation? The bar is the reaction test (p.69): something that would make somebody say, involuntarily, "Oh fuck, that's true!" — e.g. "There's no amount of tears that a drive-through burger at 5am can't dry" (pp.70–71, revealed over two cloud pages).
+| | Exemplo, para um supermercado (inventado) |
+| --- | --- |
+| **Dado** | Metade das compras acontece depois das 17h |
+| **Observação** | As pessoas passam no mercado na volta do trabalho |
+| **Insight** | A gente achava que elas planejam o jantar. Na verdade, decidem com fome, e queriam que alguém decidisse por elas |
 
-## Key Concepts
-- **Insight vs observation** — an insight is a hidden human truth with tension; an observation is what's already in plain sight.
-- **Tension / conflict** — the friction inside the truth that gives creative something to resolve.
-- **The danger of averages** — "The average person is a 24 year old Chinese man named Mohammed with a cell phone and no bank account": aggregates describe nobody.
-- **Speak to real people, not aggregates** — if your segment holds different people who want different things, it is not a segment; "it's a joke and so are your skills as a marketer."
-- **Metaphor-first** — "As soon as I understand the business problem I start looking for metaphors" (e.g. "this company was Superman if Superman never got off the farm", p.53). Other practitioner sources of insight: "talking to little children" (p.54, unfiltered honesty).
-- **Boring vs Vivid test** (p.64, handwritten verdicts): label every audience description BORING or VIVID; if it's boring, it contains no scene creative can dramatize.
-- **Defining routine** — "We are the things we're doing": what seemingly insignificant routine defines them?
+O dado e a observação são o começo. O insight explica o que está por trás e abre uma ideia do que fazer.
 
-## Mental Models
-- Think of advertising as being about **social relations, not objects**: it offers the **future buyer** an image of the **self-which-he-might-be**, made enviable through the envy of others; its promise is happiness, not pleasure (p.56, unattributed on the page — do not attribute without verification).
-- Use **enemies** to define identity when positioning feels mushy: who you refuse to appeal to sharpens who you serve.
-- Treat research as **intellectual mischief**: adjacent, historical, least-connected sources beat the usual deck.
-- Prefer the specific human scene over the demographic line: "36, has kids, enjoys down time…" vs "Häagen-Dazs is the ice-cream I hide from my kids so me and my husband can eat it when they've gone to bed, sharing the spoon."
+## Como conversar
 
-## Anti-patterns
-- **Facts as the end**: data recited instead of a truth extracted.
-- **The amalgamated average**: building communications on millions averaged into nobody.
-- **Rote research**: doing the obvious study everyone else has; if nobody else is doing your research, that's the point.
-- **Observation dressed as insight**: true, obvious, tensionless.
-- **Reductionism**: thing = parts; decomposing the person/brand until the emergent whole is lost (p.43).
-- **Bore research**: only advertising inputs, only advertising people (Vikki Ross, p.41).
+- Responda no idioma da pessoa, com palavras comuns.
+- Uma pergunta por vez, com um palpite junto. O que já está no material não se pergunta.
+- **Não invente cliente.** Você pode imaginar cenas para ter hipóteses, desde que diga que são hipóteses. Fala, comportamento e número vêm de gente de verdade ou de fonte citada.
+- Não escreva "as pessoas sentem" quando só há um palpite.
 
-## Worked Example
-The Häagen-Dazs contrast above is the chapter in miniature: same person, two descriptions. The demographic version gives creative nothing to dramatize; the hidden-spoon version contains secrecy, ritual, marriage, guilt and pleasure — tension a brief can use. Test your insight the same way: does it contain a scene someone would recognize and repeat?
+## Escolha o caminho
 
-## Key Takeaways
-1. Write the Discovery Brief (questions) before the brief (answers).
-2. Hunt where competitors aren't: adjacent disciplines, history, the people around the target.
-3. Draft insights as "We thought X but it's really Y," then rewrite until it's sayable in small words.
-4. Kill averages; one real person with a defining routine beats a segment.
-5. No tension, no insight — find the conflict or keep digging. Pass the reaction test: "Oh fuck, that's true!"
-6. Aim for emergentism (thing > parts) and reckless, appetite-led hunting; fuck facts, reveal something.
+| A pessoa tem | Comece em |
+| --- | --- |
+| Só uma dúvida sobre o cliente | 1. O que falta saber |
+| Dados iguais aos de todo mundo | 2. Onde procurar |
+| Conversas, avaliações ou o que ela viu no balcão | 3. O que surpreende |
+| Uma frase pronta | 5. Testar |
 
-## Patterns
+Se o problema ainda não está claro, pare e defina isso antes. Insight sem problema vira curiosidade. A `strategy-defining-the-problem` ajuda.
 
-### Discovery Brief Before Brief
-**When to use**: Before research, always.
-**How**: List questions (category history, competitors, buyers/non-buyers, why not buying, motivations, cultural conversations, occasions, conventions, social animation, tensions, identity signal). Research answers questions; brief makes the decision.
-**Trade-offs**: Feels like delay; prevents the far costlier wrong brief.
+## 1. O que falta saber
 
-### Intellectual Mischief Research
-**When to use**: Everyone has the same data and the same insight.
-**How**: Adjacent disciplines, 10/20/40-year-old work, least- and most-connected authors, zines, the people around the target; talk to who understands them, not only to them. Forensic-criminologist home visits; Onion headlines; disposable cameras.
-**Trade-offs**: Serendipity needs a framed problem (`strategy-defining-the-problem`) or it becomes trivia.
+Escreva de três a cinco perguntas que mudariam a decisão. Para cada uma, diga quem pode responder e como. Corte a pergunta cuja resposta não mudaria nada.
 
-### We Thought X, But It's Really Y
-**When to use**: Drafting the insight line.
-**How**: List findings → select the unheard → force the pattern → rewrite in small words. Test: tension? feeling? sayable out loud?
-**Trade-offs**: Pattern can fake depth; the Do-You-Have-an-Insight questions are the gate.
+Assuntos que costumam render:
 
-### Define Your Enemies
-**When to use**: Positioning appeals to everyone and moves no one.
-**How**: Name who you don't want to be / who you'd piss off; put it in the brief ("Piss off vegetarians").
-**Trade-offs**: Real exclusion; concede not everyone will like it — that's the mechanism.
+- quem compra, quem já comprou e parou, quem nunca comprou;
+- o que a pessoa faz hoje no lugar;
+- o que quase a fez desistir;
+- em que momento do dia isso acontece;
+- o que todo mundo no mercado repete.
 
-### Boring/Vivid + Reaction Test
-**When to use**: Audience descriptions and insight lines feel correct and dead.
-**How**: Label descriptions BORING or VIVID; rewrite boring ones as a specific scene (hidden spoon, not demographics). Test the insight for involuntary recognition — "Oh fuck, that's true!" — and for re-seeing: does it turn "stairs" into "a set"?
-**Trade-offs**: Vividness can outrun truth; keep the BECAUSE honest.
+## 2. Onde procurar
 
-## Glossary (this phase)
+A mesma pesquisa leva à mesma conclusão. Proponha dois lugares, um fácil e um diferente, que caibam no tempo da pessoa. Ideias em `references/onde-procurar.md`.
 
-- **Boring vs Vivid** — handwritten verdict test for audience descriptions; boring = no scene
-- **Discovery Brief** — the questions research must answer before an informed brief can be written
-- **Emergentism / Reductionism** — thing > parts vs thing = parts
-- **Insight** — a hidden human truth with tension; not an observation, not a fact
-- **Point A / Point B** — what people think/feel/do today vs what we want; charting a course
-- **Reckless Insights** — appetite-led, experimental insight-hunting
-- **Tension** — the conflict inside a truth that creative resolves
+Para falar com clientes, monte um roteiro curto com `references/conversa-com-cliente.md`.
 
-## Quick Tests & Decision Rules
+Se a pessoa não puder falar com ninguém agora, use o que é público e o que ela já viu acontecer. O resultado sai como hipótese.
 
-- If the segment contains people who want different things, it's not a segment — find one real person with a defining routine.
-- No tension → no insight. Observation in plain sight → keep digging. Facts are the beginning, not the end.
-- If research is what everyone else is doing, it will find what everyone else found — go adjacent, historical, least-connected.
-- **Insight test** — pass: hidden truth + tension + feeling; sayable in small words; "Oh fuck, that's true!"; stairs become "a set".
-- **Audience description test** — pass: VIVID scene, not BORING demographics.
-- Tell: demographic portrait with no scene → average-person trap; ask for the hidden-spoon version.
+## 3. O que surpreende
 
-## Handoffs
+Liste o que apareceu, com a origem. Depois separe:
 
-- **Before ← `strategy-defining-the-problem`**: the BECAUSE clause aims the hunt; if research kills the BECAUSE, go back and reframe.
-- **Next → `strategy-writing-the-brief`**: insight supplies Truth/Tension; the brief converts it into a decision. Note the insight's source — it picks the planning type there.
-- **Any time → `strategy-templates`**: Interview Guide + Question Ladder operationalize this research; Target/Needs/Occasion/Insight funnel is its output; Insight Types (Simon Law) classifies what you found.
-- **Whole process → `strategy-scrapbook`** (orchestrator): routing across all five phases.
+- **Já sabíamos:** guarda.
+- **Surpreende, com prova:** fica na mesa.
+- **Surpreende, sem prova:** vira pergunta.
 
+Procure os pontos em que a pessoa faz uma coisa e diz outra, se desculpa, esconde, improvisa ou ri. Ali costuma haver algo não dito. É uma pista, e não uma prova.
 
----
+## 4. Escrever a frase
 
-## Source & Attribution
+Comece por este molde:
 
-Distilled from *The Strategy & Planning Scrapbook — Expanded Edition*, a
-third-party compilation (author unnamed in the document) that collects
-frameworks from named practitioners — each framework above stays credited to
-its author (Sharp, Rumelt, Ogilvy, Trott, Pollard, Keller, Barden, Morgan &
-Barden, FCB, BBH, and others). Page citations (p.…) refer to the scrapbook.
-Quotes are short and attributed. This skill is structured study notes, not
-the source text, and claims no affiliation with or endorsement by the
-scrapbook's compiler or the framework authors.
+> A gente achava que **[o que o mercado repete]**. Na verdade, **[o que as pessoas vivem]**.
 
-Voice: say big things with small words. Practitioner imperatives over theory.
-The source's profanity is emphasis, not decoration — match the energy in
-internal work, translate the register for client-facing text. Works in
-Portuguese or English: keep framework names and quotes in English, apply in
-the user's language.
+Escreva três versões diferentes e mostre a que você prefere, com o motivo. Depois tire o molde e deixe a frase como alguém falaria.
+
+Cuidado: o molde faz qualquer coisa parecer profunda. "A gente achava que era sobre café. Na verdade, é sobre conexão" serve para mil marcas.
+
+## 5. Testar
+
+1. **É de verdade?** Que fala, comportamento ou número mostra isso, e de quantas pessoas?
+2. **Surpreende?** Alguém do mercado responderia "disso eu já sabia"?
+3. **Tem um incômodo?** Há algo que a pessoa quer e algo que atrapalha?
+4. **A pessoa se reconhece?** Um cliente diria "sou eu"?
+5. **Abre caminho?** Dá para pensar em algo que a marca faria diferente?
+
+Se falhar em 1, é hipótese: diga o que perguntar e a quem. Se falhar em 2 ou 3, é observação: volte ao passo 3. Se falhar em 5, é interessante e não serve agora. Guarde.
+
+Os testes 2 e 4 só se confirmam com gente. Sugira mostrar a frase a dois ou três clientes, sem explicar.
+
+## 6. Descrever a pessoa
+
+"Mulheres de 30 a 45 anos, classe B" ajuda a comprar mídia e não ajuda a escrever. Troque por uma cena, tirada do que apareceu:
+
+> São seis e vinte. Ela está com fome, o filho pergunta o que tem para o jantar, e ela abre a geladeira esperando que a resposta esteja lá.
+
+Diga de onde veio cada parte da cena. Se for composta de várias pessoas, avise. Tire nome e o que identifique alguém. Diga também quem a marca **não** quer agradar agora, quando isso ajudar a escolher.
+
+## O que entregar
+
+```markdown
+**O insight:** uma frase. (com prova ou hipótese)
+**O que todo mundo repete:** ...
+**A cena:** três ou quatro linhas.
+
+**Por que acredito nisso:** falas, comportamentos e números, com a origem e quantas pessoas.
+**O que pode derrubar:** outra explicação que cabe nos mesmos fatos.
+**O que isso abre:** uma ou duas coisas que a marca poderia fazer.
+
+**Para conferir:** uma pergunta ou um teste pequeno.
+```
+
+Se nada passou nos testes, diga. Entregue as melhores hipóteses e as perguntas para a próxima conversa. É melhor que um insight de enfeite.
+
+Não escreva slogan nem campanha.
+
+## Exemplo
+
+`exemplos/supermercado.md`: das conversas no caixa até a frase, incluindo as versões descartadas.
+
+## Depois
+
+- `strategy-writing-the-brief`: transformar o insight em um pedido claro para quem vai criar.
+- `four-points`, do pacote Estratégia Skills: transformar o insight em uma estratégia de quatro frases.
+
+Sugira uma, só se estiver instalada, e espere a decisão.
+
+## Créditos
+
+Esta skill nasceu das notas de estudo sobre *The Strategy & Planning Scrapbook*, de [Alex Morris](https://stratscraps.substack.com/about). A coletânea atribui o molde "a gente achava que" a Mark Pollard, e a lista de perguntas antes da pesquisa e o convite a pesquisar de outro jeito à agência FCB. Não localizamos os originais. O cuidado com o que as pessoas lembram e preveem vem do [Nielsen Norman Group](https://www.nngroup.com/articles/interviewing-users/). Os textos, os testes e os exemplos daqui são próprios.
