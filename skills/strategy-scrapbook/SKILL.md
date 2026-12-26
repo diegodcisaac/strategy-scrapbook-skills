@@ -1,141 +1,107 @@
 ---
 name: strategy-scrapbook
-description: "Orchestrator for the strategy-scrapbook skill set: runs the full brand/communications strategy process across five phase skills — strategy-defining-the-problem, strategy-finding-insight, strategy-writing-the-brief, strategy-evaluating-creative, strategy-templates — distilled from The Strategy & Planning Scrapbook (Expanded Edition). Use when starting a strategy engagement end-to-end, when unsure which phase you're in, when work is stuck and needs re-routing, or to check phase handoffs. Requires the five sibling skills installed alongside; it routes to them instead of duplicating their content. Works in Portuguese or English; framework names and quotes stay in English."
+description: >-
+  Mostra por onde começar um trabalho de marca e acompanha do pedido até a
+  aprovação da peça: problema, insight, briefing e avaliação, uma etapa por
+  vez. Use quando a pessoa disser "não sei por onde começar", "me ajuda nesse
+  projeto do começo ao fim", "travou e não sei em que ponto estou" ou "já
+  tenho isso, qual é o próximo passo?". Funciona melhor com as outras cinco
+  skills do pacote instaladas. Em inglês: strategy process, where to start,
+  end-to-end brand strategy. Se a pessoa já sabe a etapa, use direto a skill
+  dela.
+license: MIT
+metadata:
+  author: Diego Isaac
+  version: "0.2.0"
 ---
 
-# Strategy Scrapbook — Orchestrator
+# Por onde começar
 
-The integrated workflow from *The Strategy & Planning Scrapbook — Expanded
-Edition*, split into five phase skills. This skill does not duplicate them: it
-diagnoses where you are, routes you to the right phase, and guards the
-handoffs between phases.
+Ajude a pessoa a descobrir em que ponto o trabalho está e qual é o próximo passo. Depois acompanhe, sem pular a conversa e sem fazer etapa que ela não precisa.
 
-**Dependency:** install alongside `strategy-defining-the-problem`,
-`strategy-finding-insight`, `strategy-writing-the-brief`,
-`strategy-evaluating-creative` and `strategy-templates`. When a phase is
-needed, load that sibling skill and work from it.
+## Como conversar
 
-## The Philosophy (all five phases)
+- Responda no idioma da pessoa, com palavras comuns. Ela não precisa saber o nome das etapas nem das skills.
+- Leia o que ela enviou antes de perguntar. Pergunte uma coisa por vez, com um palpite junto.
+- Uma etapa por vez. No fim de cada uma, mostre o resultado e espere a decisão.
+- Não refaça o que já está bom. Se ela tem pesquisa, comece pela pesquisa.
+- Marque o que é fato, o que é suposição e o que falta decidir, e leve isso adiante.
 
-- **Strategy is taking stuff away** until one single powerful thought remains
-  (Dave Trott). If you're adding, you're probably decorating. Its essence is
-  choosing what not to do (Michael Porter).
-- **The job, in 4 lines:** find the real problem and outline a "way-in";
-  uncover hidden truths about real people that can be levers to success; smash
-  the corporate filter; create more power than the ingredients suggest.
-- **Provoke, don't summarize.** A brief — and a strategy — is judged by
-  clarity, brevity and **fertility**: does it generate work, or just describe?
-- **Exploration, not paint-by-numbers** (p.5): fundamentals + thought starters
-  + inspiration. Read front to back, skip to the section, or open randomly.
-  Whatever gets you there. There is no one perfect way; method ideology is an
-  anti-pattern.
-- **Say big things with small words.** Practitioner imperatives over theory.
-  The source's profanity is emphasis, not decoration — match the energy in
-  internal work, translate the register for client-facing text. Works in
-  Portuguese or English: framework names and quotes stay in English, apply in
-  the user's language.
+## 1. Descobrir o ponto
 
-## Entry Diagnosis — Where Are You?
+| O que a pessoa conta | O que falta | Quem ajuda |
+| --- | --- | --- |
+| "Pediram um app", "as vendas pararam", "ninguém concorda" | Saber qual é o problema | `strategy-defining-the-problem` |
+| "Tenho dados e nenhuma ideia", "meu público é mulher de 30 a 45" | Entender o que as pessoas vivem | `strategy-finding-insight` |
+| "Sei o que quero dizer e preciso pedir a alguém" | Um pedido claro | `strategy-writing-the-brief` |
+| "Chegaram as opções", "todo mundo deu palpite" | Escolher e dar retorno | `strategy-evaluating-creative` |
+| "Travei", "não tenho verba", "tenho que apresentar" | Um empurrão | `strategy-templates` |
 
-Ask (or infer) which of these is true, then route:
+Se duas linhas servem, comece pela mais acima, porque o que vem depois depende dela. Diga em uma frase onde você acha que ela está e por quê: "Você já sabe o problema. O que falta é ouvir os clientes. Começamos por aí?"
 
-| Symptom | Phase | Load |
-|---|---|---|
-| "The client asked for X" / growth stalled, nobody agrees why / brief arrived pre-solved | 1. Defining the Problem | `strategy-defining-the-problem` |
-| Problem framed, but research returns facts, observations, averages — no truth with tension | 2. Finding Insight | `strategy-finding-insight` |
-| Insight exists; need the decision, positioning, one-pager or creative brief | 3. Writing the Brief | `strategy-writing-the-brief` |
-| Creative is on the table; feedback is diluting it, or nobody can say if it's good | 4. Evaluating the Creative | `strategy-evaluating-creative` |
-| Need a deck structure, ideation method, research tool, brand model, or a constraint turned into fuel | 5. Templates (any time) | `strategy-templates` |
-| Starting from zero, full engagement | 1 → 2 → 3 → 4, pulling 5 as needed | this skill, phase by phase |
+**Pedido pequeno, caminho pequeno.** Para um post, bastam três perguntas: o que precisa mudar, para quem, e por que a pessoa acreditaria. Não abra um projeto para isso.
 
-Routing rules:
+## 2. Fazer a etapa
 
-- **Never skip Phase 1.** If you can't finish "…BECAUSE…", you don't have a
-  problem yet — don't research, don't brief.
-- **Templates are not a phase you graduate to.** Pull them into the phase
-  you're in; the handoff list in `strategy-templates` says which template
-  serves which phase.
-- **Stuck usually means wrong phase, not weak effort.** Dead insight lines →
-  back to Phase 2. Creative reviews going in circles → check the Phase 3
-  brief-as-contract before blaming the work. A brief that restates the
-  client's problem → back to Phase 1 reframing.
-- **One typology, fully committed** applies to the process too: don't blend
-  phases to avoid a decision. Each phase ends in an artifact (below); if the
-  artifact doesn't exist, the phase isn't done.
+Use a skill indicada, com as instruções dela. Não a resuma de memória.
 
-## Phase Handoffs — What Feeds What
+Se ela não estiver instalada, diga qual falta e que ela está no [repositório](https://github.com/diegodcisaac/strategy-scrapbook-skills). Ofereça seguir com uma versão curta: a pergunta da etapa, o resultado da tabela abaixo e a conferência. Avise que é a versão curta.
 
-1. **Defining the Problem → Finding Insight.**
-   Artifact: one BECAUSE sentence + problem type (Category / Product /
-   Culture / Brand) + way-in. The BECAUSE aims the insight hunt; the
-   Discovery Brief in Phase 2 validates it. If research kills the BECAUSE,
-   return to Phase 1 and reframe — don't brief on a dead frame.
-2. **Finding Insight → Writing the Brief.**
-   Artifact: one insight (hidden human truth + tension + feeling, sayable in
-   small words, passes "Oh fuck, that's true!") + its primary source
-   (Consumer / Category Convention / Tension / Desired Behavior). The insight
-   supplies Truth/Tension; the source picks the planning type in Phase 3
-   (Classic / Disruption / Cultural Strategy / Action Advertising).
-3. **Writing the Brief → Evaluating the Creative.**
-   Artifact: Kernel (Diagnosis → Guiding Policy → Coherent Actions) + the
-   stated DECISION + one comms focus + a brief with clarity, brevity and
-   fertility. The brief is a contract: creative is judged on strategy, not
-   on checklist, and the brief is the first line of defense when cold feet
-   arrive.
-4. **Evaluating the Creative → (defend or loop).**
-   Artifact: a judgment — choose and defend undiluted, kill, or loop back.
-   Loop signals: no tension in the work → Phase 2 insight was an observation;
-   off-strategy → Phase 3 brief was vague ("go north"); "right" but dull →
-   stay in Phase 4 and apply noticeable/memorable/irrefutable.
-5. **Templates ⇄ every phase.**
-   Problem Definition Canvas / Causes Diagram (Phase 1) · Interview Guide /
-   Question Ladder / Journey Map (Phase 2) · Brief template / Project
-   Overview / Big Idea / brand models (Phase 3) · Idea Charter / Thinking
-   Hats / presentation frameworks (Phase 4) · A Beautiful Constraint / Fast
-   Idea Generator whenever stuck.
+## 3. Conferir antes de seguir
 
-## The Whole Process on One Screen
+| Etapa | Pergunta que ela responde | Só siga quando existir |
+| --- | --- | --- |
+| Problema | O que está travando, e comunicação resolve? | Uma frase com "porque", confirmada ou marcada como provisória |
+| Insight | O que as pessoas vivem e quase ninguém diz? | Uma frase com a prova, ou marcada como hipótese |
+| Briefing | O que vamos dizer, e o que vai ficar de fora? | Uma página com uma decisão |
+| Avaliação | Esta ideia faz o que precisava fazer? | Seguir, ajustar ou parar, com o motivo |
 
-```
-BECAUSE sentence ──► hidden truth + tension ──► DECISION + brief ──► choose & defend
-   (Phase 1)              (Phase 2)                (Phase 3)            (Phase 4)
-        ▲                                                              │
-        └──────────── loop back when the artifact fails its test ──────┘
-              Phase 5 templates plug into every step
+Se a pessoa quiser seguir sem o resultado, siga. Escreva a suposição à vista e diga qual resposta mudaria tudo.
+
+## 4. Voltar quando for preciso
+
+Travar costuma ser sinal de que falta algo de uma etapa anterior.
+
+| O que está acontecendo | Volte para |
+| --- | --- |
+| As frases de insight são todas parecidas com as do mercado | A conversa com clientes |
+| O briefing repete o pedido original | O problema |
+| Cada ideia vai para um lado | A decisão do briefing |
+| As ideias são corretas, e ninguém se interessa | O insight |
+| A pesquisa desmentiu a causa | O problema. É uma boa notícia, porque chegou antes da campanha |
+| Preço, produto ou entrega aparecem em toda conversa | Quem cuida disso. Comunicação não resolve sozinha |
+
+Volte só até onde precisa, e aproveite o que continua valendo.
+
+## 5. Guardar o fio
+
+Em um trabalho de mais de uma etapa, mantenha este resumo e atualize ao fim de cada uma:
+
+```markdown
+**Projeto:** ...
+**Onde estamos:** etapa e próximo passo
+**O problema:** ... (confirmado ou provisório)
+**O insight:** ... (com prova ou hipótese)
+**A decisão:** vamos [isto], e não [aquilo]
+**A ideia escolhida:** ...
+**Estamos supondo:** ...
+**Falta decidir:** ... e quem decide
 ```
 
-Quick gates before moving on:
+Deixe em branco o que ainda não existe. Se der para gravar arquivos, pergunte antes se ela quer um. Em uma conversa nova, basta colar o resumo.
 
-- Phase 1: BECAUSE in one sentence, lever communications can move; growth
-  check — reach all category buyers, easy to buy, distinctive assets,
-  consistent, no excuses not to buy.
-- Phase 2: insight is not an observation; audience description is VIVID, not
-  BORING; no average person anywhere.
-- Phase 3: Diagnosis exists, DECISION stated, ONE focus chosen, story in ≤10
-  consumer quotes, team leaves knowing something new.
-- Phase 4: noticeable, memorable, irrefutable; log line ≤~140 characters;
-  whole dog lives; dullness treated as the cardinal sin.
+Não coloque nomes, telefones nem outros dados de clientes.
 
-## Scope & Limits
+## O que não fazer
 
-Distilled from the scrapbook only — first from extracted text, then redone
-image-aware: all 230 pages read visually, so image-carried frameworks,
-diagrams, handwriting and worked examples are folded in with page citations
-(p.…). Remaining limits: a handwritten strategy wall (p.10) is largely
-illegible beyond fragments; some tiny-print annotations are paraphrased
-(percentages/labels exact); a few uncaptioned image-only pages are recorded
-without interpretation; source typos are preserved and flagged ("Vivality"
-[sic], "NOTICABLE", "Dan Weiden"). For hands-on work, combine with
-project-specific context.
+- Não rode as quatro etapas de uma vez para entregar tudo pronto. As decisões do meio são da pessoa.
+- Não transforme a ordem em regra. Ela existe para ajudar.
+- Não invente pesquisa para completar uma etapa.
 
----
+## Exemplo
 
-## Source & Attribution
+`exemplos/supermercado.md`: o caso inteiro em uma página, do pedido de um app até a decisão sobre a mesa do jantar.
 
-Distilled from *The Strategy & Planning Scrapbook — Expanded Edition*, compiled by
-[Alex Morris](https://stratscraps.substack.com/about), which collects frameworks
-from named practitioners — each framework stays credited to its
-author (Sharp, Rumelt, Ogilvy, Trott, Pollard, Keller, Barden, Morgan &
-Barden, FCB, BBH, and others). Quotes are short and attributed. This skill
-set is structured study notes, not the source text, and claims no affiliation
-with or endorsement by the scrapbook's compiler or the framework authors.
+## Créditos
+
+Esta skill nasceu das notas de estudo sobre *The Strategy & Planning Scrapbook*, de [Alex Morris](https://stratscraps.substack.com/about), que organiza o trabalho em problema, insight, briefing, criação e modelos. As perguntas de cada etapa, as conferências, os caminhos de volta e os textos daqui são próprios.

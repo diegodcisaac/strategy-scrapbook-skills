@@ -2,184 +2,91 @@
 
 # Strategy Scrapbook Skills
 
-> Cinco skills de estratégia de marca + uma orquestradora, destiladas de *The Strategy & Planning Scrapbook* — para agentes de IA que trabalham como estrategistas, não como resumidores.
+**Leve um trabalho de marca do pedido confuso até a peça aprovada, com a IA pensando junto com você.**
 
-Five brand-strategy skills plus an orchestrator, distilled from *The Strategy
-& Planning Scrapbook — Expanded Edition* (230 slides), for AI agents that work
-like strategists, not summarizers.
+[English version](README.en.md)
 
-Built by **Diego Isaac** — brand strategist (*Posicionamento. Narrativa.
-Cultura.*) with more than a decade in brand strategy, customer experience,
-research and insights, product and business strategy, and data.
-More at [diegoisaac.com.br](https://diegoisaac.com.br).
+São seis skills em português. Uma skill é um conjunto de instruções que ensina a IA a fazer um trabalho. Com estas, ela pergunta antes de responder, separa fato de palpite e espera a sua decisão em cada passo.
 
-## Why
+Servem para quem cuida do próprio negócio e para quem trabalha com marcas de outras pessoas. Não é preciso conhecer estratégia nem saber usar IA.
 
-Most "strategy" prompts produce summaries. The scrapbook's premise is the
-opposite: **strategy is taking stuff away until one single powerful thought
-remains** (Dave Trott), and the strategist's job is to **provoke, not
-summarize** — judged by clarity, brevity and *fertility*.
+## Por onde começar
 
-These skills turn a beloved practitioner scrapbook into structured,
-on-demand knowledge an agent can actually apply mid-engagement: frameworks
-with their authors' names kept, decision rules, anti-patterns, quick tests —
-extracted from the full document, including its image-carried diagrams,
-handwriting and worked examples (all 230 pages read visually; page citations
-preserved).
+| O que está acontecendo | O que pedir | Quem ajuda |
+|---|---|---|
+| Pediram uma solução, e você desconfia que o problema é outro | "O cliente pediu um app. É disso que ele precisa?" | [`strategy-defining-the-problem`](skills/strategy-defining-the-problem/SKILL.md) |
+| Você tem dados e nenhuma ideia | "O que eu pergunto para os meus clientes?" | [`strategy-finding-insight`](skills/strategy-finding-insight/SKILL.md) |
+| Você precisa pedir algo a um designer, uma agência ou uma IA | "Me ajuda a escrever esse briefing?" | [`strategy-writing-the-brief`](skills/strategy-writing-the-brief/SKILL.md) |
+| As opções chegaram, ou todo mundo deu palpite | "Qual das três eu escolho?" | [`strategy-evaluating-creative`](skills/strategy-evaluating-creative/SKILL.md) |
+| Você travou, tem pouca verba ou precisa apresentar | "Não tenho verba para isso. E agora?" | [`strategy-templates`](skills/strategy-templates/SKILL.md) |
+| Você não sabe em que ponto está | "Me ajuda nesse projeto do começo ao fim?" | [`strategy-scrapbook`](skills/strategy-scrapbook/SKILL.md) |
 
-## The skills
+As cinco primeiras funcionam sozinhas. A última indica o caminho entre elas e funciona melhor com todas instaladas.
 
-| Skill | Phase | What it does | Reach for it when… |
-|---|---|---|---|
-| [`strategy-defining-the-problem`](skills/strategy-defining-the-problem/SKILL.md) | 1 | Finds what is holding a brand back and whether communications can fix it. In Portuguese, with a worked example | a brief arrives pre-solved, growth stalls, nobody agrees why |
-| [`strategy-finding-insight`](skills/strategy-finding-insight/SKILL.md) | 2 | Prepares customer conversations, suggests where to look and tests whether a line is an insight or just an observation. In Portuguese, with a worked example | you have data and no idea, or the audience is just an age range |
-| [`strategy-writing-the-brief`](skills/strategy-writing-the-brief/SKILL.md) | 3 | Writes a one-page brief that gives direction and leaves room to create, or reviews one you already have. In Portuguese, with templates and a worked example | you need to brief a designer, an agency, a team or an AI |
-| [`strategy-evaluating-creative`](skills/strategy-evaluating-creative/SKILL.md) | 4 | Helps you judge a piece, choose between options and give feedback a creator can use. In Portuguese, with a message template and a worked example | you have work to approve, or too many opinions are watering an idea down |
-| [`strategy-templates`](skills/strategy-templates/SKILL.md) | 5 | Paragraph presentation frameworks, A Beautiful Constraint, Fast Idea Generator, Question Ladder, Interview Guide, Journey Map, Censydiam, Benefit Ladder, Keller Resonance, Strategy Deck cards | structuring a deck, ideation, research, brand mapping, constraint as fuel |
-| [`strategy-scrapbook`](skills/strategy-scrapbook/SKILL.md) | Orchestrator | Entry diagnosis, routing between phases, phase handoffs and gates | starting end-to-end, or stuck and unsure which phase you're in |
+## Veja funcionando
 
-Each phase skill is **fully standalone** — its own frameworks, patterns,
-glossary slice and quick tests, with handoffs to its siblings named at the
-natural transition points. Install one, or all six.
+Uma rede de supermercados perde vendas para o atacarejo e pede um app de fidelidade. O caso é inventado.
 
-## How the orchestrator routes
+> **Ela:** Pediram um app de fidelidade. Acho que não é isso, mas não sei explicar.
+>
+> **IA:** O fato é a perda de clientes, e o app é a solução que veio junto. Vamos guardar o app por enquanto. As pessoas sumiram ou continuam indo e levam menos?
+
+Elas continuavam indo e levavam menos. As conversas no caixa mostraram que o que cansa no jantar não é cozinhar, é decidir. O app virou uma mesa com o jantar de hoje, testada por uma semana em uma loja.
+
+Leia [o caso inteiro em uma página](skills/strategy-scrapbook/exemplos/supermercado.md).
+
+## Instalação
+
+### No aplicativo Claude, sem terminal
+
+1. Nesta página, clique em **Code**, depois em **Download ZIP**, e descompacte o arquivo.
+2. Abra a pasta `skills`. Escolha uma das pastas que estão dentro dela e compacte.
+3. No Claude, abra **Plugins**, clique em **Add** e em **Upload plugin**, e envie o arquivo. Se o seu menu mostrar **Customize**, vá em Skills, clique em **+**, em **Create skill** e em **Upload a skill**.
+4. Repita com as outras que quiser usar.
+5. Abra uma conversa e conte o que está acontecendo.
+
+A execução de código precisa estar ligada nas configurações. Se o menu estiver diferente, veja a [ajuda oficial](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+### No Claude Code
 
 ```
-BECAUSE sentence ──► hidden truth + tension ──► DECISION + brief ──► choose & defend
-   (Phase 1)              (Phase 2)                (Phase 3)            (Phase 4)
-        ▲                                                              │
-        └──────────── loop back when the artifact fails its test ──────┘
-              Phase 5 templates plug into every step
+/plugin marketplace add diegodcisaac/strategy-scrapbook-skills
+/plugin install strategy-scrapbook@strategy-scrapbook-skills
 ```
 
-The orchestrator (`strategy-scrapbook`) diagnoses where you are from the
-symptom — pre-solved brief, dead insight lines, circular creative reviews —
-loads the right phase skill instead of duplicating it, and guards the
-handoffs: the BECAUSE aims the insight hunt, the insight's source picks the
-planning type, the brief becomes the contract creative is judged against.
-Stuck usually means wrong phase, not weak effort.
-
-**Note:** the orchestrator depends on the five phase skills being installed
-alongside it. The phase skills have no dependencies.
-
-## Install
-
-These follow the open [Agent Skills](https://agentskills.io) standard
-(`SKILL.md` per skill), so they work in any compatible host — Claude Code,
-Codex, GitHub Copilot CLI, Amp, OpenCode, OpenClaw, and others.
+### Em outros agentes, com terminal
 
 ```bash
-# All six skills, via the cross-agent skills CLI:
-npx skills add diegodcisaac/strategy-scrapbook-skills
+npx skills add diegodcisaac/strategy-scrapbook-skills -g
 ```
 
-Or manually — copy the skill folders you want into your host's skills
-directory, e.g.:
+Precisa do [Node.js](https://nodejs.org) 22.20 ou mais novo. O `-g` instala para todos os seus projetos.
 
-```bash
-git clone https://github.com/diegodcisaac/strategy-scrapbook-skills.git
-cp -r strategy-scrapbook-skills/skills/* ~/.agents/skills/   # cross-agent root
-# Claude Code: ~/.claude/skills/ · Copilot CLI: ~/.copilot/skills/
-```
+Depois de instalar, veja [pedidos prontos para copiar](docs/USAGE.md).
 
-Works in Portuguese or English; framework names and quotes stay in English,
-applied in your language.
+## O que elas não fazem
 
-## How to use
+- **Não inventam cliente, pesquisa nem número.** Se falta prova, elas dizem o que falta.
+- **Não criam a peça.** Elas ajudam a pedir e a avaliar.
+- **Não preveem venda.** Sugerem testes pequenos antes de gastar mais.
+- **Não decidem por você.**
 
-Don't describe the skills. Bring a real problem and let the orchestrator
-route:
+Antes de enviar material de clientes, tire nomes, telefones e o que possa identificar alguém.
 
-```text
-Use the strategy-scrapbook orchestrator. A regional supermarket chain is
-losing share to discounters. The client asked for a loyalty app. I suspect
-that's not the problem. Diagnose where we are and start.
-```
+## E o Estratégia Skills?
 
-It will refuse the pre-solved brief and make you finish one sentence first
-— the business issue + **BECAUSE** + why it's happening. No BECAUSE, no
-research, no brief. That refusal is the product.
+O [Estratégia Skills](https://github.com/diegodcisaac/estrategia-skills) ajuda a decidir o que a marca deve mostrar, com atenção ao que está mudando na cultura. Este aqui acompanha o trabalho do pedido até a aprovação da peça. Os dois começam pelo problema. Escolha um para começar.
 
-Or go straight to a phase. A few prompts that show the range (full worked
-examples, EN + PT, in **[docs/USAGE.md](docs/USAGE.md)**):
+## Créditos
 
-**Reframe a stuck business (Phase 1, PT):**
+As skills nasceram das notas de estudo de Diego Isaac sobre *The Strategy & Planning Scrapbook*, de [Alex Morris](https://stratscraps.substack.com/about), que reúne ideias de muitos estrategistas. Ele vende a coletânea como [livro impresso](https://blurb.co.uk/b/10849302-the-strategy-scrapbook-expanded-edition). Os textos, os testes e os exemplos daqui são próprios, e Alex Morris não tem ligação com este projeto. O que é de cada pessoa está em [CREDITOS.md](CREDITOS.md).
 
-```text
-Usa strategy-defining-the-problem. SaaS B2B: produto bom, churn baixo,
-aquisição travada há 3 trimestres. O time acha que é preço, o fundador
-acha que é marca. Define o problema de verdade — Phoenix Checklist e
-survivorship bias incluídos.
-```
+Encontrou um erro? [Abra uma issue](https://github.com/diegodcisaac/strategy-scrapbook-skills/issues). As mudanças estão no [histórico de versões](CHANGELOG.md).
 
-**Audit a dead audience description (Phase 2, PT):**
+## Autor
 
-```text
-Usa strategy-finding-insight. Público atual: "Mulheres 30–45, classe B,
-mães, valorizam praticidade e qualidade." Audita Boring vs Vivid e
-reescreve como cena. Depois força: "We thought X but it's really Y."
-```
+Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA.
 
-**Force a brief to decide (Phase 3, EN):**
+## Licença
 
-```text
-Use strategy-writing-the-brief. Insight: "We thought people plan dinner,
-but really they decide at 6pm, tired, in front of an open fridge."
-Kernel, one comms focus, and answer out loud: What DECISION have you made?
-```
-
-**Defend creative from dilution (Phase 4, EN):**
-
-```text
-Use strategy-evaluating-creative. Four feedback rounds added a mascot, a
-jingle and a promo to a simple idea. Whole-dog check, then tell me what
-to defend and what to kill.
-```
-
-**Turn a constraint into fuel (Phase 5, EN):**
-
-```text
-Use strategy-templates. Media budget is 10% of the category leader's, no
-TV. How can we make this constraint beautiful? Run the We Can If wheel.
-```
-
-The pattern: name the skill (or the orchestrator), bring the real
-situation, and let the frameworks do the pushing — BECAUSE framing,
-Discovery Brief, Kernel + DECISION, noticeable/memorable/irrefutable,
-A Beautiful Constraint. Stuck usually means wrong phase, not weak effort;
-the orchestrator's symptom table in [docs/USAGE.md](docs/USAGE.md) routes
-you in seconds.
-
-## Attribution & honesty
-
-*The Strategy & Planning Scrapbook* is a compilation by
-[Alex Morris](https://stratscraps.substack.com/about), who collects frameworks
-from named practitioners and sells it as
-[a printed book](https://blurb.co.uk/b/10849302-the-strategy-scrapbook-expanded-edition). Those frameworks belong to their authors: Byron Sharp,
-Richard Rumelt, David Ogilvy, Dave Trott, Mark Pollard, Kevin Lane Keller,
-Phil Barden, Adam Morgan & Mark Barden, FCB, BBH, and many others, credited
-inline throughout.
-
-This repository is **structured study notes / extraction** — frameworks,
-decision rules and tests reorganized for agent use — not the source text.
-Quotes are short and attributed. No affiliation with or endorsement by the
-scrapbook's compiler or any framework author is claimed. If you love this
-material, start with Alex Morris's book and then the originals: *How Brands Grow*, *Good Strategy, Bad
-Strategy*, *Ogilvy on Advertising*, *Creative Mischief*, *A Beautiful
-Constraint*, *Decoded*.
-
-Known limits: a handwritten strategy wall in the source is largely illegible
-beyond fragments; some tiny-print annotations are paraphrased (percentages
-and labels exact); a few uncaptioned image-only pages are recorded without
-interpretation; source typos are preserved and flagged.
-
-## License
-
-MIT for the structuring/extraction work in this repository — see
-[LICENSE](LICENSE). The source material and the frameworks themselves remain
-their respective authors'.
-
----
-
-*Diego Isaac · [diegoisaac.com.br](https://diegoisaac.com.br) —
-Posicionamento. Narrativa. Cultura.*
+[MIT](LICENSE).
