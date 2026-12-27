@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.jpg">
+  <img src="assets/banner-en.jpg" alt="Banner. On the left, the name Strategy Scrapbook Skills and the line: Six skills that follow the work from a confusing request to an approved piece. On the right, Chocolat the bear at work">
+</picture>
+
 # Strategy Scrapbook Skills
 
 **Take brand work from a confusing request to an approved piece, with AI thinking alongside you.**
@@ -7,6 +12,8 @@
 > **Language note.** The skills and their examples are written in Brazilian Portuguese. They reply in the language you write in.
 
 ## What it does
+
+![Chocolat marks one of three hanging sheets with a red dot](assets/chocolat-cena.jpg)
 
 A skill is a set of instructions that teaches an AI how to do a job. With these six, it asks before answering, separates facts from guesses and waits for your decision at each step.
 
@@ -44,4 +51,4 @@ In the Claude app, compress each folder inside `skills` that you want to use and
 
 These skills grew out of Diego Isaac's study notes on *The Strategy & Planning Scrapbook*, by [Alex Morris](https://stratscraps.substack.com/about), who sells it as [a printed book](https://blurb.co.uk/b/10849302-the-strategy-scrapbook-expanded-edition). The text, tests and examples here are original, and Alex Morris is not affiliated with this project. Details in [CREDITOS.md](CREDITOS.md) (in Portuguese).
 
-Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI. [MIT](LICENSE).
+Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI, with the help of Chocolat, the personal AI assistant you see in the pictures. [MIT](LICENSE).
