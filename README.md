@@ -1,4 +1,7 @@
-![strategy-scrapbook-skills](assets/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Strategy Scrapbook Skills e a frase: Seis skills que acompanham o trabalho do pedido confuso até a peça aprovada. À direita, a ursa Chocolat em cena">
+</picture>
 
 # Strategy Scrapbook Skills
 
@@ -24,6 +27,8 @@ Servem para quem cuida do próprio negócio e para quem trabalha com marcas de o
 As cinco primeiras funcionam sozinhas. A última indica o caminho entre elas e funciona melhor com todas instaladas.
 
 ## Veja funcionando
+
+![Chocolat marca com um ponto vermelho uma de três folhas penduradas](assets/chocolat-cena.jpg)
 
 Uma rede de supermercados perde vendas para o atacarejo e pede um app de fidelidade. O caso é inventado.
 
@@ -85,7 +90,9 @@ Encontrou um erro? [Abra uma issue](https://github.com/diegodcisaac/strategy-scr
 
 ## Autor
 
-Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA.
+<img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, uma ursa marrom com uma pequena flor branca junto à orelha">
+
+Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA, com a ajuda da Chocolat, a assistente pessoal de IA que aparece nas imagens desta página.
 
 ## Licença
 
