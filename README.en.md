@@ -46,7 +46,7 @@ Read the [full case on one page](skills/strategy-scrapbook/exemplos/supermercado
 
 ### In the Claude app, without a terminal
 
-1. On this page, click **Code**, then **Download ZIP**. Unzip the file.
+1. On the [main page of the repository](https://github.com/diegodcisaac/strategy-scrapbook-skills), click **Code**, then **Download ZIP**. Unzip the file.
 2. Open the `skills` folder, choose one of the folders and compress it.
 3. In Claude, open **Plugins**, click **Add**, then **Upload plugin**, and send the compressed file. If the menu shows **Customize**, go to Skills, click **+**, then **Create skill** and **Upload a skill**.
 4. Repeat the process for the other skills you want to use.
