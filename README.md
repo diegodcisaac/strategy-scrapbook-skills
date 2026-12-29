@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
-  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Strategy Scrapbook Skills e a frase: Seis skills que acompanham o trabalho do pedido confuso até a peça aprovada. À direita, a ursa Chocolat em cena">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Strategy Scrapbook Skills e a frase: Seis skills para conduzir o projeto de marca, do pedido inicial à aprovação da peça. À direita, a ursa Chocolat em cena">
 </picture>
 
 # Strategy Scrapbook Skills
