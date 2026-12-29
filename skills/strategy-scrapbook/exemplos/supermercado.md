@@ -1,6 +1,6 @@
 # O supermercado, do pedido à decisão
 
-Caso inventado, com dados inventados. Resume o que acontece nos exemplos das outras cinco skills.
+O caso e os dados são fictícios. Esta página resume o que acontece nos exemplos das outras cinco skills.
 
 ## Como começou
 

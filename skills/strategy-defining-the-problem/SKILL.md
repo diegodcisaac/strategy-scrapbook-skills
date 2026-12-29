@@ -13,12 +13,12 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Definir o problema da marca
 
-Ajude a pessoa a responder duas perguntas antes de gastar com campanha: o que está travando a marca, e comunicação resolve? Você organiza os fatos e propõe explicações. A decisão é dela.
+Ajude a pessoa a responder a duas perguntas antes de investir em campanha: o que está travando a marca, e a comunicação resolve? Você organiza os fatos e propõe explicações. A decisão é dela.
 
 ## Como conversar
 
@@ -48,9 +48,9 @@ Proponha de duas a três versões com causas diferentes que caibam nos mesmos fa
 
 A frase está boa quando:
 
-- a parte depois do "porque" explica, e não repete ("vendemos menos porque a procura caiu" repete);
+- a parte depois do "porque" explica sem repetir ("vendemos menos porque a procura caiu" repete);
 - alguém pode mostrar que ela está errada;
-- dá para dizer isso a quem trabalha no balcão.
+- quem trabalha no atendimento a entenderia.
 
 Cuidado com o dado que não aparece: quem saiu não responde à pesquisa de satisfação. Pergunte quem ficou de fora dos números.
 
@@ -63,7 +63,7 @@ Cuidado com o dado que não aparece: quem saiu não responde à pesquisa de sati
 | **Costume** | As pessoas passaram a dar valor a outra coisa | Dieta virou conversa sobre saúde | Sim, se a marca tiver algo verdadeiro a dizer |
 | **Marca** | As pessoas não lembram, não entendem ou têm uma ideia errada | Acham que a padaria fecha ao meio-dia | Sim. É onde mais ajuda |
 
-Escolha um lugar principal. Se houver dois, diga qual vem primeiro: campanha para um produto com defeito leva mais gente até o defeito.
+Escolha um lugar principal. Se houver dois, diga qual vem primeiro: uma campanha para um produto com defeito expõe mais pessoas ao defeito.
 
 Se a marca parou de crescer e ninguém sabe por quê, leia `references/crescimento-de-marca.md`.
 

@@ -1,6 +1,6 @@
 # A mesa que acaba cedo
 
-Caso inventado, com dados inventados. Continua o supermercado que testa o [jantar de hoje](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-evaluating-creative/exemplos/supermercado.md).
+O caso e os dados são fictícios. O exemplo continua o caso do supermercado que testa o [jantar de hoje](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-evaluating-creative/exemplos/supermercado.md).
 
 ## O que travou
 

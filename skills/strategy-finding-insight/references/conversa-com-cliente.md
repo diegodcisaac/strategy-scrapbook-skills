@@ -5,7 +5,7 @@ Adapte ao caso. O objetivo é ouvir histórias, e não opiniões sobre a marca.
 ## Antes
 
 - Escolha pessoas diferentes: quem compra sempre, quem parou, quem nunca comprou.
-- Comece com cinco conversas e veja o que se repete. Poucas conversas mostram o que existe, e não quanta gente é assim.
+- Comece com cinco conversas e veja o que se repete. Poucas conversas mostram o que existe, mas não quantas pessoas são assim.
 - Diga para que serve, peça permissão para anotar ou gravar e aceite um não. Guarde só o que precisa.
 
 ## O roteiro
@@ -24,7 +24,7 @@ Quando aparecer algo inesperado, largue o roteiro: "Como assim?" e silêncio.
 | --- | --- | --- |
 | "Você compraria isso?" | "Quando foi a última vez que você procurou algo assim?" | As pessoas preveem mal o que vão fazer |
 | "Por que você prefere a gente?" | "Onde mais você compra isso?" | A primeira já supõe a resposta |
-| "Você costuma planejar o jantar?" | "O que vocês jantaram ontem? Como decidiu?" | O hábito declarado costuma ser mais arrumado que o de verdade |
+| "Você costuma planejar o jantar?" | "O que vocês jantaram ontem? Como decidiu?" | O hábito declarado costuma ser mais organizado do que o real |
 | "Preço é importante?" | "O que fez você levar esse, e não o outro?" | Quase todo mundo responde que sim |
 
 A memória também falha. Se der, veja a pessoa fazendo, ou confira com o que ela comprou.

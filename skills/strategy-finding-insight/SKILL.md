@@ -13,12 +13,12 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Encontrar o insight
 
-Ajude a pessoa a enxergar o cliente de um jeito que ela ainda não tinha visto, com prova. Você prepara as perguntas, procura padrões e sugere frases. Ela conhece as pessoas e diz o que soa verdadeiro.
+Ajude a pessoa a chegar a uma leitura nova do cliente, com evidência. Você prepara as perguntas, procura padrões e sugere frases. Ela conhece as pessoas e diz o que soa verdadeiro.
 
 **Insight**, aqui, é algo que o cliente vive e reconhece na hora, mas que quase ninguém do mercado diz. Ele muda o que a marca faria em seguida.
 
@@ -46,7 +46,7 @@ O dado e a observação são o começo. O insight explica o que está por trás 
 | Conversas, avaliações ou o que ela viu no balcão | 3. O que surpreende |
 | Uma frase pronta | 5. Testar |
 
-Se o problema ainda não está claro, pare e defina isso antes. Insight sem problema vira curiosidade. A `strategy-defining-the-problem` ajuda.
+Se o problema ainda não está claro, pare e defina isso antes. Sem um problema definido, o insight é apenas curiosidade. A `strategy-defining-the-problem` ajuda.
 
 ## 1. O que falta saber
 
@@ -76,7 +76,7 @@ Liste o que apareceu, com a origem. Depois separe:
 - **Surpreende, com prova:** fica na mesa.
 - **Surpreende, sem prova:** vira pergunta.
 
-Procure os pontos em que a pessoa faz uma coisa e diz outra, se desculpa, esconde, improvisa ou ri. Ali costuma haver algo não dito. É uma pista, e não uma prova.
+Procure os pontos em que a pessoa faz uma coisa e diz outra, se desculpa, esconde, improvisa ou ri. Esses pontos costumam indicar algo não dito. Trate-os como pista, e não como prova.
 
 ## 4. Escrever a frase
 
@@ -86,7 +86,7 @@ Comece por este molde:
 
 Escreva três versões diferentes e mostre a que você prefere, com o motivo. Depois tire o molde e deixe a frase como alguém falaria.
 
-Cuidado: o molde faz qualquer coisa parecer profunda. "A gente achava que era sobre café. Na verdade, é sobre conexão" serve para mil marcas.
+Atenção: o molde faz qualquer frase parecer profunda. "A gente achava que era sobre café. Na verdade, é sobre conexão" serve para mil marcas.
 
 ## 5. Testar
 
@@ -122,7 +122,7 @@ Diga de onde veio cada parte da cena. Se for composta de várias pessoas, avise.
 **Para conferir:** uma pergunta ou um teste pequeno.
 ```
 
-Se nada passou nos testes, diga. Entregue as melhores hipóteses e as perguntas para a próxima conversa. É melhor que um insight de enfeite.
+Se nada passou nos testes, diga. Entregue as melhores hipóteses e as perguntas para a próxima conversa. Isso é preferível a um insight sem sustentação.
 
 Não escreva slogan nem campanha.
 

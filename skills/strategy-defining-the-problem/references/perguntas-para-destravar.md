@@ -1,6 +1,6 @@
 # Perguntas para destravar
 
-Escolha duas ou três, conforme o que está travando. Faça uma por vez, com um palpite junto.
+Escolha duas ou três, conforme o que está travando. Faça uma por vez, acompanhada de uma hipótese.
 
 **Ninguém concorda sobre a causa**
 

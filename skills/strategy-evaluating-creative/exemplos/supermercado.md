@@ -1,6 +1,6 @@
 # Três ideias para o jantar de hoje
 
-Caso inventado, com dados inventados. Continua o [briefing do supermercado](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-writing-the-brief/exemplos/supermercado.md).
+O caso e os dados são fictícios. O exemplo continua o [briefing do supermercado](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-writing-the-brief/exemplos/supermercado.md).
 
 ## O que o briefing pedia
 

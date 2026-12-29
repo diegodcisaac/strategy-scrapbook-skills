@@ -1,6 +1,6 @@
 # O briefing do jantar de hoje
 
-Caso inventado, com dados inventados. Continua o supermercado das skills [de problema](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-defining-the-problem/exemplos/supermercado.md) e [de insight](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-finding-insight/exemplos/supermercado.md).
+O caso e os dados são fictícios. O exemplo continua o caso do supermercado das skills [de problema](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-defining-the-problem/exemplos/supermercado.md) e [de insight](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-finding-insight/exemplos/supermercado.md).
 
 ## O que chegou
 

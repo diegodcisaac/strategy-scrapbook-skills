@@ -1,6 +1,6 @@
 # O jantar decidido às seis da tarde
 
-Caso inventado, com pessoas, falas e números inventados. Continua o [supermercado que queria um app](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-defining-the-problem/exemplos/supermercado.md): a compra do mês foi para o atacarejo, e a rede quer crescer na compra da semana.
+O caso, as pessoas, as falas e os números são fictícios. O exemplo continua o [supermercado que queria um app](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-defining-the-problem/exemplos/supermercado.md): a compra do mês foi para o atacarejo, e a rede quer crescer na compra da semana.
 
 > **Ela:** Perguntei no caixa, como você sugeriu. De 30 pessoas, 21 fizeram a última compra grande no atacarejo. Agora preciso de um insight. O público é mulher de 30 a 45 anos, classe B, que valoriza praticidade.
 

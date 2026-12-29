@@ -12,12 +12,12 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Por onde começar
 
-Ajude a pessoa a descobrir em que ponto o trabalho está e qual é o próximo passo. Depois acompanhe, sem pular a conversa e sem fazer etapa que ela não precisa.
+Ajude a pessoa a identificar a etapa do trabalho e o próximo passo. Depois acompanhe a execução, sem pular a conversa e sem incluir etapas desnecessárias.
 
 ## Como conversar
 
@@ -35,7 +35,7 @@ Ajude a pessoa a descobrir em que ponto o trabalho está e qual é o próximo pa
 | "Tenho dados e nenhuma ideia", "meu público é mulher de 30 a 45" | Entender o que as pessoas vivem | `strategy-finding-insight` |
 | "Sei o que quero dizer e preciso pedir a alguém" | Um pedido claro | `strategy-writing-the-brief` |
 | "Chegaram as opções", "todo mundo deu palpite" | Escolher e dar retorno | `strategy-evaluating-creative` |
-| "Travei", "não tenho verba", "tenho que apresentar" | Um empurrão | `strategy-templates` |
+| "Travei", "não tenho verba", "tenho que apresentar" | Uma ferramenta de apoio | `strategy-templates` |
 
 Se duas linhas servem, comece pela mais acima, porque o que vem depois depende dela. Diga em uma frase onde você acha que ela está e por quê: "Você já sabe o problema. O que falta é ouvir os clientes. Começamos por aí?"
 
@@ -60,7 +60,7 @@ Se a pessoa quiser seguir sem o resultado, siga. Escreva a suposição à vista 
 
 ## 4. Voltar quando for preciso
 
-Travar costuma ser sinal de que falta algo de uma etapa anterior.
+Quando o trabalho trava, costuma faltar algo de uma etapa anterior.
 
 | O que está acontecendo | Volte para |
 | --- | --- |
@@ -73,7 +73,7 @@ Travar costuma ser sinal de que falta algo de uma etapa anterior.
 
 Volte só até onde precisa, e aproveite o que continua valendo.
 
-## 5. Guardar o fio
+## 5. Manter o registro
 
 Em um trabalho de mais de uma etapa, mantenha este resumo e atualize ao fim de cada uma:
 
@@ -95,7 +95,7 @@ Não coloque nomes, telefones nem outros dados de clientes.
 ## O que não fazer
 
 - Não rode as quatro etapas de uma vez para entregar tudo pronto. As decisões do meio são da pessoa.
-- Não transforme a ordem em regra. Ela existe para ajudar.
+- Não trate a ordem como regra obrigatória.
 - Não invente pesquisa para completar uma etapa.
 
 ## Exemplo

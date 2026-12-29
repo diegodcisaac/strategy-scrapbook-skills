@@ -48,7 +48,7 @@ Mantenha: [o que funciona].
 Problema: em [parte], a pessoa entende [isto], e precisa entender [aquilo].
 Não mude: [o que é fixo].
 Antes de refazer, diga em uma frase como você entendeu o problema.
-Depois me mostre três saídas bem diferentes, e não três versões da mesma.
+Depois me mostre três saídas bem diferentes entre si.
 Não invente fatos, números nem depoimentos.
 ```
 

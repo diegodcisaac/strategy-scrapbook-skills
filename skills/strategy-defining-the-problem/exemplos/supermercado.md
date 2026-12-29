@@ -1,6 +1,6 @@
 # O supermercado que queria um app
 
-Caso inventado, com dados inventados. Mostra uma conversa curta, em que o pedido chega com a solução dentro.
+O caso e os dados são fictícios. O exemplo mostra uma conversa curta, em que o pedido chega com a solução dentro.
 
 > **Ela:** Atendo uma rede de supermercados de bairro. Estão perdendo clientes para o atacarejo e pediram um app de fidelidade. Acho que não é isso, mas não sei explicar.
 

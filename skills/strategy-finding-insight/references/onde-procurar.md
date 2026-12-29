@@ -28,4 +28,4 @@ Escolha dois: um que dê para fazer hoje e um que o concorrente não faria.
 - A média pode não descrever ninguém. Metade compra todo dia, metade nunca compra, e a média diz "de vez em quando".
 - O que aparece junto nem sempre é causa.
 
-Internet mostra quem escreve na internet. Trate como pista e confira com gente.
+A internet mostra apenas quem escreve na internet. Trate como pista e confira com pessoas.

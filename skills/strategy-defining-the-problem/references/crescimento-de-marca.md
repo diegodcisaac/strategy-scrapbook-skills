@@ -31,6 +31,6 @@ Jenni Romaniuk e Byron Sharp chamam esses momentos de *category entry points*, e
 - **Com quem?**
 - **Junto com o quê?**
 
-Exemplo inventado, para pão: fim da tarde, voltando do trabalho, sem jantar pronto, com os filhos no carro.
+Exemplo fictício, para pão: fim da tarde, voltando do trabalho, sem jantar pronto, com os filhos no carro.
 
 Depois veja de quais momentos a marca já é lembrada e quais estão livres. Um momento livre é uma hipótese a conferir com clientes.

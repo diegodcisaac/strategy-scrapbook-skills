@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.2.1
+
+- Revisão de linguagem na documentação e nas instruções das skills. O método e os critérios não mudaram.
+
 ## 0.2.0
 
 - As seis skills foram reescritas em português, com textos, testes e exemplos próprios

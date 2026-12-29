@@ -11,12 +11,12 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Escrever o briefing
 
-Ajude a pessoa a chegar a uma página que outra pessoa entende sem reunião e que dá vontade de criar. Você organiza, corta e aponta o que ainda está em aberto. As escolhas são dela.
+Ajude a pessoa a chegar a uma página que dispense reunião para ser entendida e estimule quem vai criar. Você organiza, corta e aponta o que ainda está em aberto. As escolhas são dela.
 
 **Briefing** é um pedido com direção. Ele diz o que precisa mudar e por quê, e deixa o "como" para quem cria.
 
@@ -33,7 +33,7 @@ Os exemplos são inventados.
 - Leia tudo o que ela enviou antes de perguntar. Depois pergunte uma coisa por vez, com um palpite junto.
 - Mostre um rascunho cedo, com "falta decidir" nos pontos abertos. É mais fácil corrigir do que preencher.
 - Não invente público, dado, verba, prazo nem qualidade do produto.
-- Ajuste ao tamanho. Um post pede cinco linhas. Uma campanha pede uma página.
+- Ajuste a extensão ao pedido. Um post pede cinco linhas. Uma campanha pede uma página.
 
 ## Escolha o caminho
 
@@ -43,7 +43,7 @@ Os exemplos são inventados.
 | Um briefing pronto | **Avaliar** |
 | Só o formato ("quero um vídeo") | Uma pergunta: "o que precisa ser diferente depois que alguém assistir?" |
 
-Se o problema ainda está confuso, um briefing só espalha a confusão. Diga isso e sugira voltar à `strategy-defining-the-problem`. Se não der tempo, escreva o briefing com a suposição à vista.
+Se o problema ainda está confuso, o briefing apenas propaga a confusão. Diga isso e sugira voltar à `strategy-defining-the-problem`. Se não der tempo, escreva o briefing com a suposição à vista.
 
 ## Escrever
 
@@ -68,7 +68,7 @@ Descreva a pessoa em uma cena, e não em uma faixa de idade. Depois complete:
 
 ### 4. Uma coisa só para guardar
 
-O que ela precisa levar? Uma ideia, na linguagem de quem fala, e não um slogan. Escolha o assunto principal:
+O que ela precisa levar? Escreva uma ideia em linguagem falada, e não um slogan. Escolha o assunto principal:
 
 | Assunto | Quando faz sentido |
 | --- | --- |
@@ -89,7 +89,7 @@ De um a três fatos que sustentam a ideia. Sem fato, diga que falta. Promessa se
 - **Fixo:** formato, tamanho, prazo, verba, o que é obrigatório por lei ou pela marca, o que não pode aparecer.
 - **Livre:** todo o resto. Escreva isso, para quem cria saber onde pode arriscar.
 
-Limite claro ajuda. O que atrapalha é a regra que só aparece na hora da aprovação.
+Um limite claro ajuda. O que prejudica é a regra que só aparece na aprovação.
 
 ### 7. Como saber se funcionou
 
@@ -108,7 +108,7 @@ Use `references/modelo.md`: a versão de uma página, a versão de cinco linhas 
 5. **Ensina algo:** quem cria sai sabendo uma coisa que não sabia sobre a pessoa?
 6. **Aguenta depois:** quando alguém pedir para mudar tudo, dá para voltar a esta página e decidir?
 
-Para conferir o terceiro, esboce em uma linha três ideias bem diferentes que caberiam. Mostre como teste, e não como entrega. Se saírem iguais, volte à decisão.
+Para conferir o terceiro, esboce em uma linha três ideias bem diferentes que caberiam. Apresente-as como teste, fora da entrega. Se saírem iguais, volte à decisão.
 
 ## Avaliar um briefing pronto
 

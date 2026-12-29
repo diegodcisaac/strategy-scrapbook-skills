@@ -11,12 +11,12 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Avaliar a criação
 
-Ajude a pessoa a olhar para uma ideia, entender o que sente sobre ela e decidir: seguir, ajustar ou parar. Você organiza a conversa e mostra o que ela pode não ter visto. A escolha é dela.
+Ajude a pessoa a analisar uma ideia, entender a própria reação e decidir: seguir, ajustar ou parar. Você organiza a conversa e mostra o que ela pode não ter visto. A escolha é dela.
 
 **Avaliar** é comparar o trabalho com o que ele precisa causar em alguém. Gosto entra na conversa, mas não decide sozinho.
 
@@ -70,7 +70,7 @@ Escreva o que a peça diz, como quem conta para um amigo. Se precisar de três f
 | **Dá para saber de quem é?** | Trocando a marca, continua igual |
 | **Causa o que precisava causar?** | É boa, mas para outro problema |
 
-Se a ideia dá um friozinho na barriga, pergunte de onde ele vem. Pode ser só novidade. Pode também ser um aviso, e o próximo passo separa os dois.
+Se a ideia causa desconforto, pergunte a origem. O motivo pode ser a novidade ou um risco real. O próximo passo separa os dois.
 
 ### 4. O que não pode passar
 
@@ -97,11 +97,11 @@ Resolva a ideia antes do acabamento. Não discuta a cor do botão enquanto ningu
 
 ## Escolher entre opções
 
-1. Coloque todas no mesmo formato: nome, uma frase, o que a pessoa vê, o que ela faz depois. Assim a mais bem desenhada não ganha só pelo desenho.
+1. Coloque todas no mesmo formato: nome, uma frase, o que a pessoa vê, o que ela faz depois. Assim a escolha não é decidida pelo acabamento.
 2. Pergunte qual delas a pessoa ainda lembraria amanhã, e por quê.
 3. Passe cada uma pelas perguntas do conjunto e por "o que não pode passar".
 4. Diga qual você escolheria, o motivo e o que se perde com a escolha.
-5. Não junte partes de todas. A soma costuma ter três ideias pela metade.
+5. Não junte partes de todas. O resultado costuma ser um conjunto de ideias incompletas.
 
 Se nenhuma serve, diga. Veja se o problema está nas ideias ou no pedido que as gerou.
 
@@ -124,11 +124,11 @@ Quando pedirem uma mudança, pergunte o que preocupa a pessoa. Depois:
 - **Muda a ideia:** diga isso. Vira outra ideia, e precisa ser avaliada como tal.
 - **Mostra um risco de verdade:** pare e resolva.
 
-Defender é explicar a escolha pelo que ela precisa causar. Não é ignorar quem discorda, nem insistir no que um teste mostrou que não funciona.
+Defender é explicar a escolha pelo que ela precisa causar. Isso não autoriza ignorar quem discorda nem insistir no que um teste reprovou.
 
 ## Testar pequeno
 
-Mostre a peça a cinco pessoas parecidas com o público, por alguns segundos, sem explicar. Pergunte: "o que era?", "de quem era?", "o que você faria?". Cinco pessoas revelam confusão. Não provam que vai vender.
+Mostre a peça a cinco pessoas parecidas com o público, por alguns segundos, sem explicar. Pergunte: "o que era?", "de quem era?", "o que você faria?". Cinco pessoas podem revelar confusão, mas não comprovam venda.
 
 Se puder, publique em uma escala pequena e olhe o sinal combinado no briefing.
 

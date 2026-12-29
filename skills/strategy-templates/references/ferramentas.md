@@ -7,7 +7,7 @@
 5. [Um olhar por vez](#5-um-olhar-por-vez)
 6. [A história da apresentação](#6-a-história-da-apresentação)
 
-Os exemplos são inventados.
+Os exemplos são fictícios.
 
 ## 1. Mexer na regra
 
@@ -61,7 +61,7 @@ Para descobrir onde alguém se perde, cansa ou desiste.
 5. Marque onde mais gente para e onde dói mais. Podem ser pontos diferentes.
 6. Escolha um ponto para melhorar primeiro.
 
-A melhor fonte é fazer o caminho: compre, ligue, espere na fila. A segunda é perguntar sobre a última vez, e não sobre "como costuma ser".
+A melhor fonte é fazer o caminho: compre, ligue, espere na fila. A segunda é perguntar sobre a última vez, em vez de "como costuma ser".
 
 ## 4. O mapa das marcas
 
@@ -81,7 +81,7 @@ Para ver se a marca parece a cara da categoria, algo à parte, ou nem uma coisa 
 
 5. Pergunte: onde queremos estar? Isso combina com o tamanho e a verba?
 
-O mapa vale o que vale a resposta. Se quem respondeu foi a equipe, ele mostra o que a equipe pensa. Pergunte a clientes: "quando você pensa em [categoria], quem vem à cabeça?" e "o que essa marca tem que as outras não têm?". Nenhum lado do quadro é o certo para todos.
+A qualidade do mapa depende de quem respondeu. Se quem respondeu foi a equipe, ele mostra o que a equipe pensa. Pergunte a clientes: "quando você pensa em [categoria], quem vem à cabeça?" e "o que essa marca tem que as outras não têm?". Nenhum lado do quadro é o certo para todos.
 
 ## 5. Um olhar por vez
 

@@ -5,15 +5,15 @@
     "url": "https://github.com/diegodcisaac"
   },
   "metadata": {
-    "description": "Skills em português para levar um trabalho de marca do pedido até a peça aprovada, com a IA pensando junto.",
-    "version": "0.2.0"
+    "description": "Skills em português para conduzir um projeto de marca do pedido inicial à aprovação da peça, com apoio da IA.",
+    "version": "0.2.1"
   },
   "plugins": [
     {
       "name": "strategy-scrapbook",
       "source": "./",
-      "description": "Seis skills para trabalho de marca: definir o problema, encontrar o insight, escrever o briefing, avaliar a criação, destravar com uma ferramenta simples e saber por onde começar.",
-      "version": "0.2.0",
+      "description": "Seis skills para projetos de marca: definição do problema, insight, briefing, avaliação criativa, ferramentas de apoio e percurso entre as etapas.",
+      "version": "0.2.1",
       "author": {
         "name": "Diego Isaac"
       },
