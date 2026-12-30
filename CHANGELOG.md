@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.2.2
+
+- `strategy-evaluating-creative`: quando a pessoa não gosta da peça e não sabe explicar, a resposta já traz uma hipótese, apoiada na peça, e a análise. Antes, podia trazer só perguntas.
+
 ## 0.2.1
 
 - Revisão de linguagem na documentação e nas instruções das skills. O método e os critérios não mudaram.

@@ -11,7 +11,7 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: "0.2.1"
+  version: "0.2.2"
 ---
 
 # Avaliar a criação
@@ -52,9 +52,15 @@ Se existe um briefing, compare com ele. Se não existe, peça três respostas cu
 
 ### 1. A primeira reação
 
-Antes de analisar, pergunte: "o que você sentiu e o que entendeu na primeira olhada?" Anote com as palavras da pessoa. Essa reação só acontece uma vez, e a análise costuma apagá-la.
+Se a pessoa ainda não disse o que achou, pergunte antes de analisar: "o que você sentiu e o que entendeu na primeira olhada?" Anote com as palavras dela. Essa reação só acontece uma vez, e a análise costuma apagá-la. Só depois diga o que você percebeu.
 
-Só depois diga o que você percebeu.
+Se ela já reagiu e não sabe explicar ("não gostei, mas não sei dizer por quê"), a reação está registrada, e a análise começa nesta mesma resposta:
+
+- Diga qual é a causa mais provável do incômodo e cite o trecho da peça que a sustenta. Apresente como hipótese, porque quem confirma é a pessoa.
+- Siga até onde a peça permitir: o que manter, o que atrapalha, o próximo passo. Se a causa estiver clara, entregue também a mensagem para quem criou.
+- Feche com uma pergunta, a que mais mudaria a sua conclusão. Ela não segura a análise.
+
+Se a peça não veio, não arrisque a causa. Peça a peça e ajude a pessoa a localizar o incômodo com opções fáceis de responder.
 
 ### 2. A ideia em uma frase
 

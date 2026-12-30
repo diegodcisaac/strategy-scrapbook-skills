@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Skills em português para conduzir um projeto de marca do pedido inicial à aprovação da peça, com apoio da IA.",
-    "version": "0.2.1"
+    "version": "0.2.2"
   },
   "plugins": [
     {
       "name": "strategy-scrapbook",
       "source": "./",
       "description": "Seis skills para projetos de marca: definição do problema, insight, briefing, avaliação criativa, ferramentas de apoio e percurso entre as etapas.",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "author": {
         "name": "Diego Isaac"
       },

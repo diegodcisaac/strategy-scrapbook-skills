@@ -13,7 +13,7 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: "0.2.1"
+  version: "0.2.2"
 ---
 
 # Definir o problema da marca
